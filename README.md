@@ -1,0 +1,1 @@
+# MCP_LOCAL_AGENT_HOST_claude_project
